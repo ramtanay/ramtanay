@@ -1,13 +1,22 @@
+
 name: Wake Up Render Backends
 
 on:
   schedule:
-    - cron: '*/5 * * * 1-5'   # Every 5 minutes, Monday-Friday
+    - cron: "*/5 * * * 1-5" # Every 5 minutes, Monday-Friday (UTC)
   workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-backend-health-check
+  cancel-in-progress: false
 
 jobs:
   ping-backends:
     runs-on: ubuntu-latest
+    timeout-minutes: 3
 
     steps:
       - name: Show Current Time
@@ -15,21 +24,49 @@ jobs:
           echo "Current UTC Time:"
           date -u
 
-      - name: Wake Up APIs
+      - name: Check Render Backends
+        shell: bash
         run: |
-          echo "========================================"
-          echo "Starting server wake-up routine..."
-          echo "========================================"
+          set -uo pipefail
 
-          curl --max-time 30 -L -s -o /dev/null -w "Notepad Backend Status: %{http_code}\n" \
-            https://secure-notepad-ne8r.onrender.com/health
+          check_backend() {
+            local name="$1"
+            local url="$2"
+            local code
 
-          curl --max-time 30 -L -s -o /dev/null -w "Chat Backend Status: %{http_code}\n" \
-            https://realtime-chat-app-r204.onrender.com/health
+            echo "Checking ${name}..."
 
-          curl --max-time 30 -L -s -o /dev/null -w "RAG Backend Status: %{http_code}\n" \
-            https://rag-project-zh1z.onrender.com/health
+            code=$(curl --location --silent --show-error \
+              --max-time 90 \
+              --output /dev/null \
+              --write-out "%{http_code}" \
+              "$url") || {
+                echo "::error::${name} request failed."
+                return 1
+              }
 
-          echo "========================================"
-          echo "All ping requests completed."
-          echo "========================================"
+            echo "${name} HTTP status: ${code}"
+
+            if [[ "$code" -lt 200 || "$code" -ge 300 ]]; then
+              echo "::error::${name} returned HTTP ${code}."
+              return 1
+            fi
+          }
+
+          failed=0
+
+          check_backend "Notepad Backend" \
+            "https://secure-notepad-ne8r.onrender.com/health" || failed=1
+
+          check_backend "Chat Backend" \
+            "https://realtime-chat-app-r204.onrender.com/health" || failed=1
+
+          check_backend "RAG Backend" \
+            "https://rag-project-zh1z.onrender.com/health" || failed=1
+
+          if [[ "$failed" -ne 0 ]]; then
+            echo "::error::One or more backend health checks failed."
+            exit 1
+          fi
+
+          echo "All backend health checks passed."
