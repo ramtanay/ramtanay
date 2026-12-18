@@ -1,18 +1,30 @@
 <div align="center">
 
-# Hi, I'm Ramtanay Chakraborty 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7856E9,100:00C4FF&height=95&section=header" width="100%" alt="" />
+
+# 🚀 Hey, I'm Ramtanay Chakraborty 👋
 
 **Associate Software Developer at Embee Software** · Kolkata, India
 
-![Python](https://img.shields.io/badge/Python-24557A?style=flat-square&logo=python&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-B51746?style=flat-square&logo=angular&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-34465D?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white)
+<img alt="Building AI-powered applications" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1250&color=00AEDB&center=true&vCenter=true&width=620&lines=Building+AI-powered+applications;Engineering+Python+backends;Building+RAG+and+LLM+applications;Exploring+deep+learning+and+computer+vision;Designing+real-time+systems;Developing+with+Angular+and+.NET" />
+
+<br>
+
+<img src="https://img.shields.io/github/followers/ramtanay?style=for-the-badge&logo=github&color=00C4FF&labelColor=0D1117" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/ramtanay?style=for-the-badge&logo=github&color=00C4FF&labelColor=0D1117" alt="GitHub stars" />
+<img src="https://komarev.com/ghpvc/?username=ramtanay&style=for-the-badge&color=00C4FF&label=PROFILE+VIEWS" alt="Profile views" />
 
 [LinkedIn](https://www.linkedin.com/in/ramtanay/) · [All repositories](https://github.com/ramtanay?tab=repositories) · [Coding practice](https://github.com/ramtanay/leetcode)
 
+<img src="./assets/profile-trail.svg" width="100%" alt="" />
+
 </div>
+
+## 👨‍💻 About me
+
+<img align="right" alt="Coding animation" width="30%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+🎓 **B.Tech graduate in Computer Science and Engineering**
 
 I build web applications and Python APIs. I especially enjoy following a request all the way through a system, from a filter someone selects in a browser to the SQL query that determines what they see.
 
@@ -20,7 +32,11 @@ At **Embee Software**, I work on the MWP Applications team. Since joining in Nov
 
 Outside work, I explore document search, computer vision, and data analysis. My [AI Study Assistant](https://github.com/ramtanay/rag-project) explores a practical question. *How can I find the right passage in a long PDF and use it to answer a question?*
 
+<br clear="right" />
+
 ## 🚀 Featured projects
+
+<p align="center"><img alt="How does a face unlock a notebook?" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1250&color=00AEDB&center=true&vCenter=true&width=620&lines=How+does+a+face+unlock+a+notebook%3F;How+do+you+search+a+PDF+by+meaning%3F;How+does+a+chat+message+arrive+instantly%3F" /></p>
 
 <div align="center">
 
@@ -54,7 +70,11 @@ A full-stack notes app with password and face authentication.
 
 For my final-year project, I studied how to distinguish **AI-generated images from real photographs**. I combined EfficientNet-B0 with frequency information from Fourier transforms and edge information from Sobel filters. On a dataset of about 60,000 images, my best run reached **82% accuracy** and **0.90 ROC AUC**.
 
+<img src="./assets/profile-trail.svg" width="100%" alt="" />
+
 ## 🧰 Tech stack
+
+<p align="center"><img alt="Angular and .NET at work" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1250&color=00AEDB&center=true&vCenter=true&width=620&lines=Angular+and+.NET+at+work;Python+and+FastAPI+for+AI+projects;SQL+and+Power+BI+for+data+analysis" /></p>
 
 <div align="center">
 
@@ -113,3 +133,11 @@ Render · Railway · Vercel · Netlify
 I’m working through more complex SQL Server queries, studying how LINQ and async methods fit into .NET APIs, and practicing [data structures and algorithms in Python](https://github.com/ramtanay/leetcode).
 
 If you’re working on **Python backends, retrieval systems, or computer vision**, I’d love to hear what you’re building. [Connect with me on LinkedIn ↗](https://www.linkedin.com/in/ramtanay/)
+
+<div align="center">
+
+<img alt="Build. Break. Debug. Improve. Repeat." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1250&color=00AEDB&center=true&vCenter=true&width=620&lines=Build.+Break.+Debug.+Improve.+Repeat.;Thanks+for+visiting+my+profile!" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C4FF,100:1a1b27&height=140&section=footer" width="100%" alt="" />
+
+</div>
