@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7856E9,100:00C4FF&height=95&section=header" width="100%" alt="" />
-
-# 🚀 Hey, I'm Ramtanay Chakraborty 👋
+<img src="./assets/orbit.svg" width="100%" alt="Ramtanay Chakraborty — Software Developer | Backend engineering, applied AI and data" />
 
 **Associate Software Developer at Embee Software** · Kolkata, India
 
@@ -48,6 +46,8 @@ A full-stack notes app with password and face authentication.
 
 </div>
 
+<img src="./assets/auth.svg" width="100%" alt="Sign in → Verify identity → Check access → Open notes" />
+
 **How it works**
 
 - **Sign-in** — bcrypt verifies passwords, while DeepFace uses ArcFace embeddings to compare faces.
@@ -66,6 +66,8 @@ A full-stack notes app with password and face authentication.
 
 ## 🎓 Computer science & research
 
+<img src="./assets/signal.svg" width="100%" alt="" />
+
 **B.Tech in Computer Science and Engineering** · DIATM, Durgapur · MAKAUT · 2022–2026
 
 For my final-year project, I studied how to distinguish **AI-generated images from real photographs**. I combined EfficientNet-B0 with frequency information from Fourier transforms and edge information from Sobel filters. On a dataset of about 60,000 images, my best run reached **82% accuracy** and **0.90 ROC AUC**.
@@ -78,7 +80,9 @@ For my final-year project, I studied how to distinguish **AI-generated images fr
 
 <div align="center">
 
-### ⚙️ Backend & APIs
+<img src="./assets/glyph0.svg" width="48" alt="" />
+
+### Backend & APIs
 
 <img src="https://skillicons.dev/icons?i=python,cs,flask,fastapi,dotnet" alt="" height="40" />
 
@@ -86,7 +90,9 @@ For my final-year project, I studied how to distinguish **AI-generated images fr
 
 REST APIs · JWT · bcrypt · Flask-SocketIO · WebSockets · Background processing
 
-### 🌐 Frontend
+<img src="./assets/glyph1.svg" width="48" alt="" />
+
+### Frontend
 
 <img src="https://skillicons.dev/icons?i=angular,react,ts,js,html,css,tailwind" alt="" height="40" />
 
@@ -94,7 +100,9 @@ REST APIs · JWT · bcrypt · Flask-SocketIO · WebSockets · Background process
 
 PrimeNG · RxJS · Responsive design · REST API integration
 
-### 🗄️ Databases
+<img src="./assets/glyph2.svg" width="48" alt="" />
+
+### Databases
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" alt="" height="40" />
 
@@ -102,7 +110,9 @@ PrimeNG · RxJS · Responsive design · REST API integration
 
 SQL · Stored procedures · Relational data modeling
 
-### 🤖 AI & machine learning
+<img src="./assets/glyph3.svg" width="48" alt="" />
+
+### AI & machine learning
 
 <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv" alt="" height="40" />
 
@@ -110,13 +120,17 @@ SQL · Stored procedures · Relational data modeling
 
 Computer vision · Embeddings · FAISS · Retrieval-augmented generation
 
-### 📊 Data analytics
+<img src="./assets/glyph4.svg" width="48" alt="" />
+
+### Data analytics
 
 **Power BI · Microsoft Excel · Pivot tables · pandas · NumPy**
 
 Data cleaning · KPI analysis · Dashboards · Data visualization · Data storytelling
 
-### 🛠️ Tools & DevOps
+<img src="./assets/glyph5.svg" width="48" alt="" />
+
+### Tools & DevOps
 
 <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" alt="" height="40" />
 
@@ -126,7 +140,7 @@ Render · Railway · Vercel · Netlify
 
 </div>
 
----
+<img src="./assets/profile-trail.svg" width="100%" alt="" />
 
 ## 🌱 What I’m learning
 
@@ -138,6 +152,6 @@ If you’re working on **Python backends, retrieval systems, or computer vision*
 
 <img alt="Build. Break. Debug. Improve. Repeat." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1250&color=00AEDB&center=true&vCenter=true&width=620&lines=Build.+Break.+Debug.+Improve.+Repeat.;Thanks+for+visiting+my+profile!" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C4FF,100:1a1b27&height=140&section=footer" width="100%" alt="" />
+<img src="./assets/tide.svg" width="100%" alt="" />
 
 </div>
