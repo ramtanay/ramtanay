@@ -29,7 +29,7 @@ Outside work, I explore document search, computer vision, and data analysis. My 
 | [Employee Attendance](https://github.com/ramtanay/Employee_Attendance_System) | Registers faces and compares facial embeddings to record attendance. | FastAPI, ArcFace, MySQL |
 | [Real-Time Chat](https://github.com/ramtanay/realtime-chat-app) | Lets signed-in users exchange messages without refreshing the page. | React, Flask-SocketIO, JWT |
 | [InsightFlow AI](https://github.com/ramtanay/InsightFlow-AI) | Lets users filter sales data, explore charts, and ask questions in plain English. | Streamlit, Plotly, PandasAI, Gemini |
-| [Road Accident Analysis](https://github.com/ramtanay/Road_Accident_Analysis) | An interactive dashboard for comparing accident severity across vehicle types and road conditions. | Power BI |
+| [Road Accident Analysis](https://github.com/ramtanay/Road_Accident_Analysis) | An interactive dashboard for comparing accident severity across vehicle types and road conditions. | Excel |
 
 ## 🎓 Computer science & research
 
