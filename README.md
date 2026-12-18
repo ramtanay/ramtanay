@@ -20,12 +20,29 @@ At **Embee Software**, I work on the MWP Applications team. Since joining in Nov
 
 Outside work, I explore document search, computer vision, and data analysis. My [AI Study Assistant](https://github.com/ramtanay/rag-project) explores a practical question. *How can I find the right passage in a long PDF and use it to answer a question?*
 
-## 🔎 Selected projects
+## 🚀 Featured projects
+
+<div align="center">
+
+### 🔐 [Secure Notepad](https://github.com/ramtanay/secure-notepad)
+
+A full-stack notes app with password and face authentication.
+
+`React` `Flask` `PostgreSQL` `DeepFace` `ArcFace` `JWT` `bcrypt`
+
+</div>
+
+**How it works**
+
+- **Sign-in** — bcrypt verifies passwords, while DeepFace uses ArcFace embeddings to compare faces.
+- **Access control** — Flask checks the user's JWT and role to decide which actions they can perform.
+- **Note management** — The React editor sends requests to the Flask API, which stores and retrieves notes in PostgreSQL.
+
+### More projects
 
 | Project | What I built | Core tools |
 | --- | --- | --- |
 | [AI Study Assistant](https://github.com/ramtanay/rag-project) | Splits PDFs into passages, retrieves relevant text by meaning, and uses it to generate answers. | FastAPI, FastEmbed, FAISS, Groq |
-| [Secure Notepad](https://github.com/ramtanay/secure-notepad) | A private notes app with password and face authentication. | React, Flask, DeepFace, PostgreSQL |
 | [Employee Attendance](https://github.com/ramtanay/Employee_Attendance_System) | Registers faces and compares facial embeddings to record attendance. | FastAPI, ArcFace, MySQL |
 | [Real-Time Chat](https://github.com/ramtanay/realtime-chat-app) | Lets signed-in users exchange messages without refreshing the page. | React, Flask-SocketIO, JWT |
 | [InsightFlow AI](https://github.com/ramtanay/InsightFlow-AI) | Lets users filter sales data, explore charts, and ask questions in plain English. | Streamlit, Plotly, PandasAI, Gemini |
@@ -37,13 +54,59 @@ Outside work, I explore document search, computer vision, and data analysis. My 
 
 For my final-year project, I studied how to distinguish **AI-generated images from real photographs**. I combined EfficientNet-B0 with frequency information from Fourier transforms and edge information from Sobel filters. On a dataset of about 60,000 images, my best run reached **82% accuracy** and **0.90 ROC AUC**.
 
-## 🧰 Tools I use
+## 🧰 Tech stack
 
-- **Backend** · Python, C#, FastAPI, Flask, ASP.NET Core, SQLAlchemy
-- **Frontend** · TypeScript, Angular, PrimeNG, RxJS, React, Tailwind CSS
-- **Databases** · SQL Server, PostgreSQL, MySQL, SQLite
-- **Machine learning & analytics** · TensorFlow, Keras, scikit-learn, OpenCV, pandas, NumPy, Power BI
-- **Development & deployment** · Git, Docker, Render, Vercel, Netlify
+<div align="center">
+
+### ⚙️ Backend & APIs
+
+<img src="https://skillicons.dev/icons?i=python,cs,flask,fastapi,dotnet" alt="" height="40" />
+
+**Python · C# · Flask · FastAPI · ASP.NET Core · SQLAlchemy**
+
+REST APIs · JWT · bcrypt · Flask-SocketIO · WebSockets · Background processing
+
+### 🌐 Frontend
+
+<img src="https://skillicons.dev/icons?i=angular,react,ts,js,html,css,tailwind" alt="" height="40" />
+
+**Angular · React · TypeScript · JavaScript · HTML · CSS · Tailwind CSS**
+
+PrimeNG · RxJS · Responsive design · REST API integration
+
+### 🗄️ Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" alt="" height="40" />
+
+**SQL Server · PostgreSQL · MySQL · SQLite · MongoDB**
+
+SQL · Stored procedures · Relational data modeling
+
+### 🤖 AI & machine learning
+
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv" alt="" height="40" />
+
+**TensorFlow · Keras · scikit-learn · OpenCV · DeepFace**
+
+Computer vision · Embeddings · FAISS · Retrieval-augmented generation
+
+### 📊 Data analytics
+
+**Power BI · Microsoft Excel · Pivot tables · pandas · NumPy**
+
+Data cleaning · KPI analysis · Dashboards · Data visualization · Data storytelling
+
+### 🛠️ Tools & DevOps
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" alt="" height="40" />
+
+**Git · GitHub · Docker · Postman · VS Code**
+
+Render · Railway · Vercel · Netlify
+
+</div>
+
+---
 
 ## 🌱 What I’m learning
 
